@@ -1,0 +1,189 @@
+/* Visually hidden class for accessible labels */
+.visually-hidden {
+  position: absolute !important;
+  height: 1px;
+  width: 1px;
+  overflow: hidden;
+  clip: rect(1px, 1px, 1px, 1px);
+  white-space: nowrap;
+}
+
+/* Form container */
+.form-post {
+  max-width: 700px;
+  margin: 1.5rem auto;
+  background: var(--bg-light);
+  padding: 1.75rem 2rem;
+  border-radius: var(--radius);
+  box-shadow: var(--shadow);
+  display: flex;
+  flex-direction: column;
+  gap: 1.25rem;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  color: var(--text-dark);
+}
+
+/* Text inputs and textarea */
+.form-post input[type="text"],
+.form-post textarea {
+  width: 100%;
+  padding: 0.65rem 1rem;
+  font-size: 1rem;
+  border: 1.5px solid var(--border);
+  border-radius: 6px;
+  background: var(--input-bg, #fafafa);
+  transition: border-color 0.25s ease;
+  resize: vertical;
+  font-family: inherit;
+  color: var(--text-dark);
+}
+
+.form-post input[type="text"]:focus,
+.form-post textarea:focus {
+  outline: none;
+  border-color: var(--brand-color);
+  background: var(--bg-light);
+  box-shadow: 0 0 5px var(--brand-color);
+}
+
+/* Attachment section */
+.attachment-section {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  cursor: pointer;
+  font-weight: 600;
+  color: var(--brand-color);
+  user-select: none;
+}
+
+.attachment-section:hover,
+.attachment-section:focus-visible {
+  text-decoration: underline;
+}
+
+.attachment-label {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  font-size: 1rem;
+}
+
+.attachment-label svg {
+  color: var(--brand-color);
+}
+
+/* Attachment preview container */
+.attachment-preview {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1rem;
+  margin-top: 0.75rem;
+}
+
+/* Individual attachment preview */
+.att-preview-item {
+  position: relative;
+  flex: 1 1 180px;
+  max-width: 250px;
+  background: var(--input-bg, #fafafa);
+  border: 1px solid var(--border);
+  border-radius: 6px;
+  padding: 0.5rem;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.05);
+}
+
+/* Media styling inside preview */
+.att-preview-item audio,
+.att-preview-item video {
+  width: 100%;
+  border-radius: 4px;
+  display: block;
+}
+
+/* Remove attachment button */
+.remove-att-btn {
+  position: absolute;
+  top: 6px;
+  right: 6px;
+  background: #dc3545;
+  border: none;
+  color: #fff;
+  font-weight: 600;
+  padding: 0.2rem 0.45rem;
+  border-radius: 4px;
+  cursor: pointer;
+  font-size: 0.85rem;
+  transition: background-color 0.2s ease;
+  user-select: none;
+}
+
+.remove-att-btn:hover,
+.remove-att-btn:focus-visible {
+  background: #b02a37;
+  outline: none;
+}
+
+/* Buttons container */
+.form-btns {
+  display: flex;
+  gap: 1rem;
+  justify-content: flex-end;
+  margin-top: 1rem;
+}
+
+/* General button styling */
+.btn {
+  padding: 0.55rem 1.25rem;
+  font-size: 1rem;
+  font-weight: 600;
+  border-radius: 6px;
+  border: none;
+  cursor: pointer;
+  user-select: none;
+  transition: background-color 0.25s ease, color 0.25s ease;
+  font-family: inherit;
+}
+
+/* Primary button */
+.btn-primary {
+  background-color: var(--brand-color);
+  color: #fff;
+  box-shadow: 0 2px 8px rgb(13 110 253 / 0.4);
+}
+
+.btn-primary:hover,
+.btn-primary:focus-visible {
+  background-color: #0a58ca;
+  outline: none;
+}
+
+/* Secondary button */
+.btn-secondary {
+  background-color: #6c757d;
+  color: #fff;
+  box-shadow: 0 2px 8px rgba(108, 117, 125, 0.4);
+}
+
+.btn-secondary:hover,
+.btn-secondary:focus-visible {
+  background-color: #565e64;
+  outline: none;
+}
+
+/* Responsive */
+@media (max-width: 600px) {
+  .form-post {
+    padding: 1rem 1.25rem;
+  }
+  .form-btns {
+    flex-direction: column;
+  }
+  .btn {
+    width: 100%;
+  }
+  .att-preview-item {
+    flex: 1 1 100%;
+    max-width: 100%;
+  }
+}

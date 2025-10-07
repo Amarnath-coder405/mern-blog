@@ -1,0 +1,164 @@
+.blog-card {
+  background-color: var(--bg-light);
+  color: var(--text-dark);
+  border-radius: var(--radius);
+  box-shadow: var(--shadow);
+  padding: 2rem;
+  margin-bottom: 2rem;
+  transition: background-color 0.3s ease, color 0.3s ease;
+  overflow: hidden;
+}
+
+.dark-mode .blog-card {
+  background-color: var(--bg-dark);
+  color: var(--text-light);
+}
+
+/* Header */
+.blog-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 1rem;
+}
+
+.blog-title {
+  font-size: 1.5rem;
+  font-weight: 600;
+  color: var(--brand-color);
+  margin: 0;
+}
+
+.blog-meta__timestamp {
+  font-size: 0.9rem;
+  color: var(--gray);
+}
+
+/* Body */
+.blog-body {
+  margin-bottom: 1.5rem;
+}
+
+.blog-body__para {
+  margin-bottom: 1rem;
+  line-height: 1.6;
+}
+
+.attachment-media {
+  margin-top: 1rem;
+  width: 100%;
+  max-height: 400px;
+  border-radius: var(--radius);
+}
+
+/* Actions */
+.blog-actions {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 1.5rem;
+}
+
+.vote-btns button,
+.edit-delete button {
+  margin-right: 0.75rem;
+}
+
+/* Comments */
+.comment-section {
+  border-top: 1px solid var(--border);
+  padding-top: 1.5rem;
+}
+
+.comment-section__title {
+  font-size: 1.2rem;
+  margin-bottom: 1rem;
+}
+
+.comment-list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.comment-entry {
+  margin-bottom: 1rem;
+  padding-bottom: 1rem;
+  border-bottom: 1px solid var(--border);
+}
+
+.comment-main {
+  margin-bottom: 0.5rem;
+}
+
+.comment-time {
+  font-size: 0.85rem;
+  color: var(--gray);
+}
+
+.comment-actions {
+  margin-top: 0.25rem;
+}
+
+.reply-list {
+  margin-left: 1.5rem;
+  list-style: none;
+  padding-left: 0;
+  margin-top: 0.75rem;
+}
+
+.reply-entry {
+  font-size: 0.95rem;
+  margin-bottom: 0.5rem;
+}
+
+.comment-form input,
+.comment-form textarea,
+.reply-form textarea {
+  margin-bottom: 0.5rem;
+}
+
+.comment-form button,
+.reply-form button {
+  margin-top: 0.5rem;
+}
+
+.reply-form {
+  margin-top: 1rem;
+}
+
+.reply-buttons {
+  display: flex;
+  gap: 0.5rem;
+}
+
+/* Icon Buttons */
+.icon-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.4rem;
+  background-color: transparent;
+  border: none;
+  color: var(--text-dark);
+  cursor: pointer;
+  font-size: 0.95rem;
+  transition: color 0.2s ease;
+}
+
+.icon-btn:hover {
+  color: var(--brand-color);
+}
+
+.dark-mode .icon-btn {
+  color: var(--text-light);
+}
+
+.dark-mode .icon-btn:hover {
+  color: var(--brand-color);
+}
+
+/* Utility small button */
+.btn.small {
+  padding: 0.4rem 0.75rem;
+  font-size: 0.9rem;
+}

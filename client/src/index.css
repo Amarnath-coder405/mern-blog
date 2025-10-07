@@ -1,0 +1,145 @@
+/* index.css – Global Reset and Root Styles */
+
+/* Box sizing and reset */
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+/* HTML settings */
+html {
+  scroll-behavior: smooth;
+  -webkit-text-size-adjust: 100%; /* For iOS Safari */
+  text-size-adjust: 100%;         /* For modern browsers */
+}
+
+/* Body base styling */
+body {
+  font-family: 'Segoe UI', Roboto, sans-serif;
+  background-color: var(--bg-light);
+  color: var(--text-dark);
+  line-height: 1.6;
+  min-height: 100vh;
+  transition: background-color 0.3s, color 0.3s;
+}
+
+/* Root CSS Variables */
+:root {
+  --brand-color: #0d6efd;
+  --brand-color-dark: #0a58ca;
+  --bg-light: #ffffff;
+  --bg-dark: #121212;
+  --text-dark: #212529;
+  --text-light: #f8f9fa;
+  --gray: #6c757d;
+  --border: #dee2e6;
+  --radius: 8px;
+  --shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+  --transition: all 0.3s ease;
+}
+
+/* Dark mode overrides */
+.dark-mode {
+  --bg-light: #121212;
+  --text-dark: #f8f9fa;
+  --border: #2c2c2c;
+}
+
+/* Global container */
+.container {
+  max-width: 1100px;
+  margin: 0 auto;
+  padding: 2rem 1rem;
+}
+
+/* Utility classes */
+.text-center {
+  text-align: center;
+}
+
+.mt-1 { margin-top: 0.5rem; }
+.mt-2 { margin-top: 1rem; }
+.mt-3 { margin-top: 1.5rem; }
+.mb-1 { margin-bottom: 0.5rem; }
+.mb-2 { margin-bottom: 1rem; }
+.mb-3 { margin-bottom: 1.5rem; }
+
+/* Form elements */
+input,
+textarea,
+select {
+  font-family: inherit;
+  font-size: 1rem;
+  padding: 0.75rem;
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  width: 100%;
+  margin-bottom: 1rem;
+  background-color: #fff;
+  transition: var(--transition);
+  color: var(--text-dark);
+}
+
+.dark-mode input,
+.dark-mode textarea,
+.dark-mode select {
+  background-color: #1e1e1e;
+  color: var(--text-light);
+  border-color: #333;
+}
+
+/* Button base */
+.btn {
+  padding: 0.6rem 1.2rem;
+  border: none;
+  border-radius: var(--radius);
+  cursor: pointer;
+  background-color: var(--brand-color);
+  color: #fff;
+  font-size: 1rem;
+  transition: var(--transition);
+  font-weight: 500;
+}
+
+.btn:hover {
+  background-color: var(--brand-color-dark);
+}
+
+/* Toast container (if using react-toastify) */
+.Toastify__toast-container {
+  z-index: 9999;
+}
+
+/* Page fade-in animation */
+.fade-in {
+  animation: fadeIn 0.6s ease-in-out forwards;
+  opacity: 0;
+}
+
+@keyframes fadeIn {
+  to {
+    opacity: 1;
+  }
+}
+
+/* Scrollbar customization */
+::-webkit-scrollbar {
+  width: 8px;
+}
+::-webkit-scrollbar-thumb {
+  background-color: var(--brand-color);
+  border-radius: 10px;
+}
+
+/* Visually hidden (for accessibility) */
+.visually-hidden {
+  position: absolute !important;
+  height: 1px;
+  width: 1px;
+  overflow: hidden;
+  clip: rect(1px, 1px, 1px, 1px);
+  white-space: nowrap;
+}
